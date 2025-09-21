@@ -1,0 +1,182 @@
+
+body{
+    background: linear-gradient(115deg,#4B0082,#6A0DAD,#FF4DA6);
+    margin: 0;
+    color: white;
+}
+.Navbar{
+    text-align: center;
+    margin-top: 0px;
+    color: white;
+    padding:16px;
+    width: 100%;
+    flex-wrap:wrap ;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+
+    background:linear-gradient(to right,#4B0082 50%,#FF4DA6 50%) ;
+}
+.Navbar h1{
+    font-size: 3em;
+}
+.Get-Started{
+    border: none;
+    background-color:#FF4DA6 ;
+    border-radius: 16px;
+    height: 50px;
+    width: 160px;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.4);
+
+}
+.Get-Started:hover{
+    border: none;
+    background-color:#a93971 ;
+    border-radius: 3px;
+    height: 50px;
+    width: 160px;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.9);
+
+}
+
+.features-container {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.feature-card {
+  background: rgba(0,0,0,0.2);
+  padding: 24px;
+  border-radius: 12px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.feature-icon {
+  font-size: 40px;
+  color: #ff4da6; /* pink accent */
+  margin-bottom: 12px;
+}
+
+.feature-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: white;
+}
+
+.feature-text {
+  font-size: 0.95rem;
+  color: white;
+}
+.Chat{
+    text-align: center;
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 40px;
+
+}
+.Box{
+  background: rgba(0,0,0,0.2);
+  padding: 24px;
+  border-radius: 12px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.What{
+    text-align: center;
+}
+.Offer{
+    text-align: center;
+}
+
+.Contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+form {
+  background: rgba(255, 255, 255, 0.1); /* translucent */
+  backdrop-filter: blur(10px);           /* blur effect */
+  -webkit-backdrop-filter: blur(10px);   /* safari support */
+  border-radius: 15px;
+  padding: 30px;
+  width: 350px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.Labels {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.Contact-input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 14px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+  transition: all 0.2s ease;
+}
+
+.Contact-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.Contact-input:focus {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.02);
+}
+
+.Contact-button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.Contact-message{
+    resize: none;
+    min-height: 120px;
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.02);
+    width: 100%;
+    border-radius: 12px;
+    padding-bottom: 30px;
+
+}
+
+.Contact-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
